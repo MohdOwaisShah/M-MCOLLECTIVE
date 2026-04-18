@@ -1,0 +1,45 @@
+{
+  "tagline": "Our Menu",
+  "title": "Curated Services for All",
+  "description": "From precision engineering for hair to deep restorative skin treatments, our menu is designed to serve every individual with modern luxury.",
+  "pdfButtonLabel": "Full Service Menu (PDF)",
+  "categories": [
+    {
+      "id": "hair",
+      "name": "Hair",
+      "services": [
+        { "id": "1", "name": "The Muse Cut", "duration": "45 min", "price": "Rs 1,500 /-", "description": "Precision haircut including wash and signature style.", "isPopular": true },
+        { "id": "4", "name": "Textural Shaping", "duration": "60 min", "price": "Rs 2,000 /-", "description": "Specialized cutting for curly or heavy textured hair." },
+        { "id": "hair-clipper", "name": "Clipper Standard", "duration": "30 min", "price": "Rs 1,000 /-", "description": "Classic fade or uniform length with precision finish." },
+        { "id": "hair-color", "name": "Full Color Revive", "duration": "120 min", "price": "Rs 3,500+ /-", "description": "All-over color application or root touch-up." }
+      ]
+    },
+    {
+      "id": "grooming",
+      "name": "Grooming",
+      "services": [
+        { "id": "2", "name": "Classic Hot Towel Shave", "duration": "30 min", "price": "Rs 1,200 /-", "description": "Traditional straight-razor shave with essential oils.", "isPopular": true },
+        { "id": "grooming-beard", "name": "Beard Sculpt & Steam", "duration": "45 min", "price": "Rs 1,500 /-", "description": "Detailed shaping with steam treatment and beard oil." },
+        { "id": "grooming-executive", "name": "The Executive Groom", "duration": "75 min", "price": "Rs 2,500 /-", "description": "The Muse Cut combined with a Classic Shave." }
+      ]
+    },
+    {
+      "id": "skin",
+      "name": "Skin",
+      "services": [
+        { "id": "3", "name": "Gentleman's Facial", "duration": "60 min", "price": "Rs 2,200 /-", "description": "Deep cleaning and extraction tailored for skin texture.", "isPopular": true },
+        { "id": "skin-hydra", "name": "HydraGlow Treatment", "duration": "45 min", "price": "Rs 3,000 /-", "description": "Advanced hydration for an immediate radiant finish." },
+        { "id": "skin-detox", "name": "Detox Pore Cleanse", "duration": "60 min", "price": "Rs 2,500 /-", "description": "Focused on clarifying and smoothing congested skin." }
+      ]
+    },
+    {
+      "id": "packages",
+      "name": "Packages",
+      "services": [
+        { "id": "pkg-bridal", "name": "Bridal Glow Package", "duration": "90 min", "price": "Rs 5,500 /-", "description": "Premium hair and skin preparation for the big day." },
+        { "id": "pkg-collective", "name": "The Collective Day", "duration": "180 min", "price": "Rs 8,000 /-", "description": "Full hair, skin, and grooming experience." },
+        { "id": "pkg-seasonal", "name": "Seasonal Refresh", "duration": "90 min", "price": "Rs 4,200 /-", "description": "Curated service bundle for the current season." }
+      ]
+    }
+  ]
+}

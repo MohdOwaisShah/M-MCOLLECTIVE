@@ -1,0 +1,8 @@
+[
+  { "name": "Hair", "iconName": "Scissors", "count": "12 Services" },
+  { "name": "Grooming", "iconName": "User", "count": "8 Services" },
+  { "name": "Skin", "iconName": "Sparkles", "count": "10 Services" },
+  { "name": "Bridal", "iconName": "Heart", "count": "5 Packages" },
+  { "name": "Kids Cuts", "iconName": "Baby", "count": "4 Services" },
+  { "name": "Packages", "iconName": "Package", "count": "6 Bundles" }
+]

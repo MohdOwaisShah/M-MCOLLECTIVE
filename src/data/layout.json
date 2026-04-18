@@ -1,0 +1,21 @@
+{
+  "logo": {
+    "text": "M&M",
+    "span": "COLLECTIVE"
+  },
+  "navLinks": [
+    { "name": "Home", "href": "/" },
+    { "name": "Services", "href": "#services" },
+    { "name": "Gallery", "href": "#gallery" },
+    { "name": "Team", "href": "#team" },
+    { "name": "Contact", "href": "#contact" }
+  ],
+  "footer": {
+    "tagline": "Experience the standard of\nInclusive Beauty.",
+    "copyright": "© 2024 Mane & Muse Collective. All Rights Reserved.",
+    "links": [
+      { "name": "Privacy Policy", "href": "#" },
+      { "name": "Terms of Service", "href": "#" }
+    ]
+  }
+}

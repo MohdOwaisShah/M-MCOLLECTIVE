@@ -1,0 +1,17 @@
+{
+  "tagline": "Muse Studio Feed",
+  "title": "The Art of Transformation",
+  "beforeAfter": {
+    "title": "Precision Sculpting",
+    "description": "Witness the refinement of a classic beard sculpt and skin fade. Our masters focus on the architecture of your face to create the most balanced, elevated version of you.",
+    "beforeImage": "/images/beard-before.png",
+    "afterImage": "/images/beard-after.png"
+  },
+  "images": [
+    { "src": "/images/gallery-1.png", "alt": "Platinum Bob", "category": "Color & Cut" },
+    { "src": "/images/hero-1.png", "alt": "Salon Interior", "category": "Atmosphere" },
+    { "src": "/images/hero-2.png", "alt": "Precision Detail", "category": "Grooming" },
+    { "src": "/images/gallery-1.png", "alt": "Modern Style", "category": "Styling" },
+    { "src": "/images/hero-1.png", "alt": "Luxury Space", "category": "Interior" }
+  ]
+}

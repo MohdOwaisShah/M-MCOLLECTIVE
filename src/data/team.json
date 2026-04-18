@@ -1,0 +1,31 @@
+{
+  "tagline": "The Talent",
+  "title": "The Collective Behind the Chair",
+  "description": "A diverse group of artisans dedicated to the craft of inclusive beauty. We believe in creating a space where everyone leaves feeling like the best version of themselves.",
+  "members": [
+    {
+      "name": "Julian Vane",
+      "role": "Master Barber & Founder",
+      "fact": "Has a collection of 50+ vintage straight razors.",
+      "image": "/images/team-1.png"
+    },
+    {
+      "name": "Elena Muse",
+      "role": "Senior Color Specialist",
+      "fact": "Can identify over 200 shades of blonde by eye.",
+      "image": "/images/team-2.png"
+    },
+    {
+      "name": "Marcus Thorne",
+      "role": "Skin Therapy Lead",
+      "fact": "Spent 2 years studying skincare in Seoul.",
+      "image": "/images/team-1.png"
+    },
+    {
+      "name": "Sophia Chen",
+      "role": "Artistic Director",
+      "fact": "Her work has been featured in Vogue & GQ.",
+      "image": "/images/team-2.png"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "tagline": "Established 2024",
+  "title": {
+    "main": "Unisex",
+    "italic": "Beauty",
+    "end": "Redefined."
+  },
+  "description": "Precision cuts, modern grooming, and luxury skincare in a space meticulously designed for everyone. Experience the new standard of inclusive excellence.",
+  "buttons": {
+    "primary": { "label": "Reserve Your Seat", "href": "#" },
+    "secondary": { "label": "View Services Menu", "href": "#services" }
+  },
+  "images": {
+    "main": { "src": "/images/hero-1.png", "alt": "Luxury Salon Interior" },
+    "secondary": { "src": "/images/hero-2.png", "alt": "Modern Grooming Detail" }
+  },
+  "rating": {
+    "value": "4.9",
+    "label": "Google Rating"
+  }
+}

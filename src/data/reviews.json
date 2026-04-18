@@ -1,0 +1,25 @@
+{
+  "tagline": "Testimonials",
+  "title": "Voices from the Collective",
+  "averageRating": "4.9/5 on Google Reviews",
+  "items": [
+    {
+      "name": "Michael R.",
+      "service": "Classic Shave & Fade",
+      "text": "The best grooming experience I've ever had. Julian's attention to detail is unmatched. The hot towel treatment is a game changer.",
+      "rating": 5
+    },
+    {
+      "name": "Sarah L.",
+      "service": "Balayage & Styling",
+      "text": "Finally found a salon that understands what 'natural blonde' means. Elena is a literal artist. The vibe here is so welcoming.",
+      "rating": 5
+    },
+    {
+      "name": "David K.",
+      "service": "Kids Cut",
+      "text": "Took my 5-year old son here and they were so patient and kind. He actually enjoyed the haircut for once! Highly recommend for families.",
+      "rating": 5
+    }
+  ]
+}
